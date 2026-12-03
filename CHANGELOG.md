@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.14.3](https://github.com/City-of-Helsinki/linkedregistrations-ui/compare/linkedregistrations-ui-v1.14.2...linkedregistrations-ui-v1.14.3) (2026-12-03)
+
+
+### Dependencies
+
+* Bump glob from 13.0.6 to 14.0.6 ([737d0f1](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/737d0f17472a8fcb047a433099595477c67d5529))
+* Bump terser from 5.51.2 to 5.51.4 ([920b173](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/920b17361ff88e2125f0919a1e3b35ad5781500c))
+
 ## [1.14.2](https://github.com/City-of-Helsinki/linkedregistrations-ui/compare/linkedregistrations-ui-v1.14.1...linkedregistrations-ui-v1.14.2) (2026-11-26)
 
 
