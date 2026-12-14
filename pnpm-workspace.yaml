@@ -1,5 +1,5 @@
-# Don't allow dependencies to be used before they have been released for at least 1 week
-minimumReleaseAge: 10080
+# Don't allow dependencies to be used before they have been released for at least 4 days
+minimumReleaseAge: 5760
 
 # Don't warn about ignored build scripts
 ignoredBuiltDependencies: []

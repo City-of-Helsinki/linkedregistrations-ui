@@ -2,10 +2,10 @@
   "name": "linkedregistrations-ui",
   "version": "1.14.3",
   "private": true,
-  "packageManager": "pnpm@11.28.5",
+  "packageManager": "pnpm@12.28.0",
   "engines": {
     "node": "^24",
-    "pnpm": ">=11.28.5"
+    "pnpm": ">=12.28.0"
   },
   "scripts": {
     "dev": "pnpm update-runtime-env && next dev -p 3001",
