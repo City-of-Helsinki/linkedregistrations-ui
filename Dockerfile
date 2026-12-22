@@ -44,23 +44,11 @@ USER default:root
 ENV NEXT_BUILD_CPUS=1 \
     NEXT_TELEMETRY_DISABLED=1
 
-# Build-time values injected by Azure pipelines (via --build-arg).
-ARG PORT
+# Used by the Sentry Next.js build configuration.
 ARG SENTRY_PROJECT
-ARG SENTRY_ORG
-ARG SENTRY_URL
-ARG SENTRY_SOURCEMAPS_PATH
-ARG NEXT_ENV
-ARG NEXT_PUBLIC_SENTRY_RELEASE
 
-# When building locally with Docker Compose, the auth token can be provided using SENTRY_AUTH_TOKEN environment variable.
-# Our AzDO pipeline uses /secrets/SENTRY_AUTH_TOKEN to pass the auth token so this works there too.
-RUN --mount=type=secret,id=SENTRY_AUTH_TOKEN,gid=0,target=/secrets/SENTRY_AUTH_TOKEN \
-    SENTRY_AUTH_TOKEN="$(cat /secrets/SENTRY_AUTH_TOKEN 2>/dev/null)" pnpm build
+RUN pnpm build
 
-# Sentry CLI rewrites and injects debug IDs to source files and maps.
-RUN pnpm exec sentry-cli sourcemaps inject ${SENTRY_SOURCEMAPS_PATH:-/app/.next/static /app/.next/server}
- 
 # ============================================================
 FROM registry.access.redhat.com/ubi9/nodejs-24-minimal AS production
 # ============================================================
