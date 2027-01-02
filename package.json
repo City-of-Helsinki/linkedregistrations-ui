@@ -1,6 +1,6 @@
 {
   "name": "linkedregistrations-ui",
-  "version": "1.14.3",
+  "version": "1.15.0",
   "private": true,
   "packageManager": "pnpm@12.28.0",
   "engines": {
