@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.15.0](https://github.com/City-of-Helsinki/linkedregistrations-ui/compare/linkedregistrations-ui-v1.14.3...linkedregistrations-ui-v1.15.0) (2027-01-02)
+
+
+### Features
+
+* Pnpm update to version 12.28.0 ([1b4c2e3](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/1b4c2e3215a78e99e4725536ca17130d190e951a))
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([5f324a6](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/5f324a632b089d6ec92544bf970933177682abc4))
+* Bump es-toolkit from 1.52.0 to 1.54.0 ([c6467e3](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/c6467e38891c0a01464abd5bef60391239ad06c1))
+* Bump postcss-selector-parser from 6.1.5 to 6.1.6 ([78676d8](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/78676d86f2c9787359d17e2760f961f25ff76aa5))
+* Bump vite from 8.3.4 to 8.3.7 ([5ab4c81](https://github.com/City-of-Helsinki/linkedregistrations-ui/commit/5ab4c81dc05679c5a01736f56db4f411859e8b4c))
+
 ## [1.14.3](https://github.com/City-of-Helsinki/linkedregistrations-ui/compare/linkedregistrations-ui-v1.14.2...linkedregistrations-ui-v1.14.3) (2026-12-03)
 
 
